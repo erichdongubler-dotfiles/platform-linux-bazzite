@@ -83,6 +83,15 @@ that).
    systemctl --user start zellij-web
    ```
 
+1. Set up `zellij terminal` with the correct font:
+
+   ```nushell
+   let target_dir = '~/.local/share/fonts/erichdongubler/nerd-font/JetBrainsMono' | path expand
+   mkdir $target_dir
+   http get 'https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/JetBrainsMono.tar.xz'
+     | tar -xvf- --xz --directory $target_dir
+   ```
+
 ## `full`
 
 ### KDE
